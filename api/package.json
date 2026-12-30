@@ -1,0 +1,13 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file=.env src/server.js",
+    "seed": "node --env-file=.env seed.js"
+  },
+  "dependencies": {
+    "cors": "...",
+    "express": "..."
+  }
+}
