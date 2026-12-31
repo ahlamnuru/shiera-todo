@@ -3,8 +3,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node --watch --env-file=.env src/server.js",
-    "seed": "node --env-file=.env seed.js"
+    "dev": "node --watch --env-file=.env src/server.ts",
+    "seed": "node --env-file=.env seed.ts",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "cors": "...",
