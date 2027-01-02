@@ -1,0 +1,10 @@
+{
+  "name": "shiera-todo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --dir api dev",
+    "seed": "pnpm --dir api seed",
+    "typecheck": "pnpm --dir api typecheck"
+  }
+}
